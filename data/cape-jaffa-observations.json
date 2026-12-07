@@ -2,7 +2,7 @@
   "station_id": "026095",
   "station_name": "Cape Jaffa (The Limestone)",
   "source": "https://www.bom.gov.au/fwo/IDS60801/IDS60801.94813.json",
-  "collected_at_utc": "2026-12-07T09:08:22Z",
+  "collected_at_utc": "2026-12-07T10:47:21Z",
   "observations": [
     {
       "time_utc": "2026-11-09T01:30:00Z",
@@ -9810,6 +9810,27 @@
       "gust_kn": 23.0,
       "direction": "SSE",
       "pressure_hpa": 1027.2
+    },
+    {
+      "time_utc": "2026-12-07T09:30:00Z",
+      "wind_kn": 13.0,
+      "gust_kn": 19.0,
+      "direction": "SSE",
+      "pressure_hpa": 1027.6
+    },
+    {
+      "time_utc": "2026-12-07T10:00:00Z",
+      "wind_kn": 11.0,
+      "gust_kn": 17.0,
+      "direction": "SSE",
+      "pressure_hpa": 1027.5
+    },
+    {
+      "time_utc": "2026-12-07T10:30:00Z",
+      "wind_kn": 9.0,
+      "gust_kn": 15.0,
+      "direction": "SSE",
+      "pressure_hpa": 1027.8
     }
   ]
 }
