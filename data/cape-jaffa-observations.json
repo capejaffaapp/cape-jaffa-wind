@@ -2,7 +2,7 @@
   "station_id": "026095",
   "station_name": "Cape Jaffa (The Limestone)",
   "source": "https://www.bom.gov.au/fwo/IDS60801/IDS60801.94813.json",
-  "collected_at_utc": "2026-12-18T05:49:33Z",
+  "collected_at_utc": "2026-12-18T12:29:00Z",
   "observations": [
     {
       "time_utc": "2026-11-09T01:30:00Z",
@@ -13492,6 +13492,97 @@
       "gust_kn": 28.0,
       "direction": "S",
       "pressure_hpa": 1025.3
+    },
+    {
+      "time_utc": "2026-12-18T06:00:00Z",
+      "wind_kn": 24.0,
+      "gust_kn": 30.0,
+      "direction": "S",
+      "pressure_hpa": 1025.6
+    },
+    {
+      "time_utc": "2026-12-18T06:30:00Z",
+      "wind_kn": 23.0,
+      "gust_kn": 31.0,
+      "direction": "S",
+      "pressure_hpa": 1025.6
+    },
+    {
+      "time_utc": "2026-12-18T07:00:00Z",
+      "wind_kn": 23.0,
+      "gust_kn": 29.0,
+      "direction": "S",
+      "pressure_hpa": 1025.5
+    },
+    {
+      "time_utc": "2026-12-18T07:30:00Z",
+      "wind_kn": 22.0,
+      "gust_kn": 30.0,
+      "direction": "S",
+      "pressure_hpa": 1025.8
+    },
+    {
+      "time_utc": "2026-12-18T08:00:00Z",
+      "wind_kn": 20.0,
+      "gust_kn": 27.0,
+      "direction": "S",
+      "pressure_hpa": 1025.9
+    },
+    {
+      "time_utc": "2026-12-18T08:30:00Z",
+      "wind_kn": 19.0,
+      "gust_kn": 26.0,
+      "direction": "S",
+      "pressure_hpa": 1026.0
+    },
+    {
+      "time_utc": "2026-12-18T09:00:00Z",
+      "wind_kn": 14.0,
+      "gust_kn": 20.0,
+      "direction": "SSE",
+      "pressure_hpa": 1026.3
+    },
+    {
+      "time_utc": "2026-12-18T09:30:00Z",
+      "wind_kn": 16.0,
+      "gust_kn": 22.0,
+      "direction": "SSE",
+      "pressure_hpa": 1026.6
+    },
+    {
+      "time_utc": "2026-12-18T10:00:00Z",
+      "wind_kn": 13.0,
+      "gust_kn": 18.0,
+      "direction": "SSE",
+      "pressure_hpa": 1026.5
+    },
+    {
+      "time_utc": "2026-12-18T10:30:00Z",
+      "wind_kn": 11.0,
+      "gust_kn": 16.0,
+      "direction": "SSE",
+      "pressure_hpa": 1026.5
+    },
+    {
+      "time_utc": "2026-12-18T11:00:00Z",
+      "wind_kn": 9.0,
+      "gust_kn": 14.0,
+      "direction": "SSE",
+      "pressure_hpa": 1026.7
+    },
+    {
+      "time_utc": "2026-12-18T11:30:00Z",
+      "wind_kn": 9.0,
+      "gust_kn": 15.0,
+      "direction": "SSE",
+      "pressure_hpa": 1026.8
+    },
+    {
+      "time_utc": "2026-12-18T12:00:00Z",
+      "wind_kn": 9.0,
+      "gust_kn": 14.0,
+      "direction": "SSE",
+      "pressure_hpa": 1026.9
     }
   ]
 }
