@@ -2,7 +2,7 @@
   "station_id": "026095",
   "station_name": "Cape Jaffa (The Limestone)",
   "source": "https://www.bom.gov.au/fwo/IDS60801/IDS60801.94813.json",
-  "collected_at_utc": "2026-12-24T16:20:37Z",
+  "collected_at_utc": "2026-12-24T21:26:17Z",
   "observations": [
     {
       "time_utc": "2026-11-09T01:30:00Z",
@@ -15802,6 +15802,76 @@
       "gust_kn": 8.0,
       "direction": "SSE",
       "pressure_hpa": 1024.6
+    },
+    {
+      "time_utc": "2026-12-24T16:30:00Z",
+      "wind_kn": 7.0,
+      "gust_kn": 9.0,
+      "direction": "SSE",
+      "pressure_hpa": 1024.5
+    },
+    {
+      "time_utc": "2026-12-24T17:00:00Z",
+      "wind_kn": 6.0,
+      "gust_kn": 8.0,
+      "direction": "SSE",
+      "pressure_hpa": 1024.5
+    },
+    {
+      "time_utc": "2026-12-24T17:30:00Z",
+      "wind_kn": 5.0,
+      "gust_kn": 8.0,
+      "direction": "SSE",
+      "pressure_hpa": 1024.4
+    },
+    {
+      "time_utc": "2026-12-24T18:00:00Z",
+      "wind_kn": 4.0,
+      "gust_kn": 7.0,
+      "direction": "SSE",
+      "pressure_hpa": 1024.4
+    },
+    {
+      "time_utc": "2026-12-24T18:30:00Z",
+      "wind_kn": 5.0,
+      "gust_kn": 7.0,
+      "direction": "SSE",
+      "pressure_hpa": 1024.6
+    },
+    {
+      "time_utc": "2026-12-24T19:00:00Z",
+      "wind_kn": 6.0,
+      "gust_kn": 8.0,
+      "direction": "SSE",
+      "pressure_hpa": 1024.7
+    },
+    {
+      "time_utc": "2026-12-24T19:30:00Z",
+      "wind_kn": 5.0,
+      "gust_kn": 8.0,
+      "direction": "SSE",
+      "pressure_hpa": 1024.8
+    },
+    {
+      "time_utc": "2026-12-24T20:00:00Z",
+      "wind_kn": 4.0,
+      "gust_kn": 7.0,
+      "direction": "SE",
+      "pressure_hpa": 1025.0
+    },
+    {
+      "time_utc": "2026-12-24T20:30:00Z",
+      "wind_kn": 4.0,
+      "gust_kn": 6.0,
+      "direction": "SSE",
+      "pressure_hpa": 1025.2
+    },
+    {
+      "time_utc": "2026-12-24T21:00:00Z",
+      "wind_kn": 6.0,
+      "gust_kn": 9.0,
+      "direction": "SSE",
+      "pressure_hpa": 1025.4
     }
   ]
 }
