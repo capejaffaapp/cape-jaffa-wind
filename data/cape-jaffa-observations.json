@@ -2,7 +2,7 @@
   "station_id": "026095",
   "station_name": "Cape Jaffa (The Limestone)",
   "source": "https://www.bom.gov.au/fwo/IDS60801/IDS60801.94813.json",
-  "collected_at_utc": "2026-12-28T07:56:51Z",
+  "collected_at_utc": "2026-12-28T18:53:16Z",
   "observations": [
     {
       "time_utc": "2026-11-09T01:30:00Z",
@@ -17027,6 +17027,160 @@
       "gust_kn": 13.0,
       "direction": "SSW",
       "pressure_hpa": 1010.9
+    },
+    {
+      "time_utc": "2026-12-28T08:00:00Z",
+      "wind_kn": 10.0,
+      "gust_kn": 12.0,
+      "direction": "SSW",
+      "pressure_hpa": 1010.5
+    },
+    {
+      "time_utc": "2026-12-28T08:30:00Z",
+      "wind_kn": 11.0,
+      "gust_kn": 13.0,
+      "direction": "SSW",
+      "pressure_hpa": 1010.7
+    },
+    {
+      "time_utc": "2026-12-28T09:00:00Z",
+      "wind_kn": 12.0,
+      "gust_kn": 15.0,
+      "direction": "SSW",
+      "pressure_hpa": 1010.6
+    },
+    {
+      "time_utc": "2026-12-28T09:30:00Z",
+      "wind_kn": 10.0,
+      "gust_kn": 13.0,
+      "direction": "S",
+      "pressure_hpa": 1010.6
+    },
+    {
+      "time_utc": "2026-12-28T10:00:00Z",
+      "wind_kn": 10.0,
+      "gust_kn": 14.0,
+      "direction": "S",
+      "pressure_hpa": 1010.4
+    },
+    {
+      "time_utc": "2026-12-28T10:30:00Z",
+      "wind_kn": 8.0,
+      "gust_kn": 11.0,
+      "direction": "S",
+      "pressure_hpa": 1010.4
+    },
+    {
+      "time_utc": "2026-12-28T11:00:00Z",
+      "wind_kn": 6.0,
+      "gust_kn": 8.0,
+      "direction": "SSE",
+      "pressure_hpa": 1010.1
+    },
+    {
+      "time_utc": "2026-12-28T11:30:00Z",
+      "wind_kn": 6.0,
+      "gust_kn": 8.0,
+      "direction": "SE",
+      "pressure_hpa": 1009.8
+    },
+    {
+      "time_utc": "2026-12-28T12:00:00Z",
+      "wind_kn": 6.0,
+      "gust_kn": 9.0,
+      "direction": "ESE",
+      "pressure_hpa": 1009.3
+    },
+    {
+      "time_utc": "2026-12-28T12:30:00Z",
+      "wind_kn": 7.0,
+      "gust_kn": 9.0,
+      "direction": "ESE",
+      "pressure_hpa": 1009.4
+    },
+    {
+      "time_utc": "2026-12-28T13:00:00Z",
+      "wind_kn": 5.0,
+      "gust_kn": 7.0,
+      "direction": "SE",
+      "pressure_hpa": 1009.3
+    },
+    {
+      "time_utc": "2026-12-28T13:30:00Z",
+      "wind_kn": 6.0,
+      "gust_kn": 7.0,
+      "direction": "ESE",
+      "pressure_hpa": 1008.9
+    },
+    {
+      "time_utc": "2026-12-28T14:00:00Z",
+      "wind_kn": 7.0,
+      "gust_kn": 9.0,
+      "direction": "E",
+      "pressure_hpa": 1008.1
+    },
+    {
+      "time_utc": "2026-12-28T14:30:00Z",
+      "wind_kn": 8.0,
+      "gust_kn": 10.0,
+      "direction": "E",
+      "pressure_hpa": 1007.1
+    },
+    {
+      "time_utc": "2026-12-28T15:00:00Z",
+      "wind_kn": 9.0,
+      "gust_kn": 11.0,
+      "direction": "E",
+      "pressure_hpa": 1006.2
+    },
+    {
+      "time_utc": "2026-12-28T15:30:00Z",
+      "wind_kn": 11.0,
+      "gust_kn": 14.0,
+      "direction": "E",
+      "pressure_hpa": 1004.9
+    },
+    {
+      "time_utc": "2026-12-28T16:00:00Z",
+      "wind_kn": 10.0,
+      "gust_kn": 12.0,
+      "direction": "E",
+      "pressure_hpa": 1003.9
+    },
+    {
+      "time_utc": "2026-12-28T16:30:00Z",
+      "wind_kn": 11.0,
+      "gust_kn": 14.0,
+      "direction": "ENE",
+      "pressure_hpa": 1002.7
+    },
+    {
+      "time_utc": "2026-12-28T17:00:00Z",
+      "wind_kn": 11.0,
+      "gust_kn": 14.0,
+      "direction": "ENE",
+      "pressure_hpa": 1002.0
+    },
+    {
+      "time_utc": "2026-12-28T17:30:00Z",
+      "wind_kn": 11.0,
+      "gust_kn": 14.0,
+      "direction": "ENE",
+      "pressure_hpa": 1001.3
+    },
+    {
+      "time_utc": "2026-12-28T18:00:00Z",
+      "wind_kn": 11.0,
+      "gust_kn": 14.0,
+      "direction": "ENE",
+      "pressure_hpa": 1000.7
+    },
+    {
+      "time_utc": "2026-12-28T18:30:00Z",
+      "wind_kn": 12.0,
+      "gust_kn": 13.0,
+      "direction": "ENE",
+      "pressure_hpa": 1000.2
     }
   ]
 }
